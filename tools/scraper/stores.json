@@ -82,7 +82,7 @@
  "Adobe Rose": {
   "domain": "www.thrifted.com",
   "gender_prior": "m",
-  "seen": 1
+  "seen": 2
  },
  "Adsum": {
   "domain": "www.adsumnyc.com",
@@ -262,12 +262,12 @@
  "Andie": {
   "domain": "andieswim.com",
   "gender_prior": "f",
-  "seen": 8
+  "seen": 9
  },
  "Andie Swim": {
   "domain": "andieswim.com",
   "gender_prior": "f",
-  "seen": 34
+  "seen": 35
  },
  "Animaniacs": {
   "domain": "ragstock.com",
@@ -342,7 +342,7 @@
  "Assembly Label": {
   "domain": "int.assemblylabel.com",
   "gender_prior": "f",
-  "seen": 112
+  "seen": 113
  },
  "Athletic Works": {
   "domain": "www.depop.com",
@@ -437,7 +437,7 @@
  "Bather": {
   "domain": "bather.com",
   "gender_prior": "m",
-  "seen": 133
+  "seen": 134
  },
  "Battenwear": {
   "domain": "battenwear.com",
@@ -597,7 +597,7 @@
  "Bo+Tee": {
   "domain": "boandtee.com",
   "gender_prior": "f",
-  "seen": 79
+  "seen": 80
  },
  "Boardies": {
   "domain": "boardiesapparel.com",
@@ -697,7 +697,7 @@
  "Butter Goods": {
   "domain": "buttergoods.com",
   "gender_prior": "m",
-  "seen": 187
+  "seen": 188
  },
  "CDLP": {
   "domain": "cdlp.com",
@@ -722,7 +722,7 @@
  "Calvin Klein": {
   "domain": "messinahembry.com",
   "gender_prior": "m",
-  "seen": 51
+  "seen": 53
  },
  "Camilla and Marc": {
   "domain": "www.camillaandmarc.com",
@@ -922,7 +922,7 @@
  "Crop Shop Boutique": {
   "domain": "shopcsb.com",
   "gender_prior": "f",
-  "seen": 166
+  "seen": 167
  },
  "Cross Colours": {
   "domain": "crosscolours.com",
@@ -1287,7 +1287,7 @@
  "Farah": {
   "domain": "www.farah.co.uk",
   "gender_prior": "m",
-  "seen": 62
+  "seen": 63
  },
  "Farm Rio": {
   "domain": "www.farmrio.com",
@@ -1437,7 +1437,7 @@
  "Gabicci": {
   "domain": "www.gabicci.com",
   "gender_prior": "m",
-  "seen": 47
+  "seen": 48
  },
  "Gabicci Classic": {
   "domain": "gabicci.com",
@@ -1472,7 +1472,7 @@
  "Ghospell": {
   "domain": "ghospell.com",
   "gender_prior": "f",
-  "seen": 28
+  "seen": 29
  },
  "Gildan": {
   "domain": "www.depop.com",
@@ -1527,7 +1527,7 @@
  "Graphic Tees": {
   "domain": "vintage-threads.com",
   "gender_prior": "m",
-  "seen": 20
+  "seen": 21
  },
  "Grayers": {
   "domain": "grayers.com",
@@ -1792,7 +1792,7 @@
  "Jaded Man": {
   "domain": "jadedldn.com",
   "gender_prior": "m",
-  "seen": 24
+  "seen": 25
  },
  "Jaded Swim": {
   "domain": "jadedldn.com",
@@ -1887,7 +1887,7 @@
  "Kaiia The Label": {
   "domain": "kaiiathelabel.com",
   "gender_prior": "f",
-  "seen": 118
+  "seen": 119
  },
  "Kangol": {
   "domain": "www.rokit.co.uk",
@@ -1962,7 +1962,7 @@
  "Kookai": {
   "domain": "www.kookai.com.au",
   "gender_prior": "f",
-  "seen": 28
+  "seen": 29
  },
  "Ksubi": {
   "domain": "ksubi.com",
@@ -2002,7 +2002,7 @@
  "LSKD": {
   "domain": "lskd.co",
   "gender_prior": "m",
-  "seen": 111
+  "seen": 112
  },
  "La Paz": {
   "domain": "www.lapaz.pt",
@@ -2012,7 +2012,7 @@
  "Lack of Color": {
   "domain": "www.lackofcolor.com",
   "gender_prior": "u",
-  "seen": 23
+  "seen": 24
  },
  "Lacoste": {
   "domain": "www.depop.com",
@@ -2022,7 +2022,7 @@
  "Ladies": {
   "domain": "www.thevintagetwin.com",
   "gender_prior": "f",
-  "seen": 26
+  "seen": 27
  },
  "Lady White Co": {
   "domain": "ladywhiteco.com",
@@ -2417,7 +2417,7 @@
  "Nena and Pasadena": {
   "domain": "nenaandpasadena.com",
   "gender_prior": "m",
-  "seen": 2
+  "seen": 3
  },
  "Never Fully Dressed": {
   "domain": "neverfullydressed.com",
@@ -2577,7 +2577,7 @@
  "Omnes": {
   "domain": "omnes.com",
   "gender_prior": "f",
-  "seen": 24
+  "seen": 25
  },
  "Oner Active": {
   "domain": "oneractive.com",
@@ -2712,7 +2712,7 @@
  "Peppermayo": {
   "domain": "www.peppermayo.com",
   "gender_prior": "f",
-  "seen": 24
+  "seen": 25
  },
  "Percival": {
   "domain": "www.percivalclo.com",
@@ -2877,7 +2877,7 @@
  "Quiksilver": {
   "domain": "quiksilver.com",
   "gender_prior": "m",
-  "seen": 78
+  "seen": 79
  },
  "RA Denim": {
   "domain": "ashanderie.com",
@@ -3567,7 +3567,7 @@
  "Swim": {
   "domain": "leftonfriday.com",
   "gender_prior": "f",
-  "seen": 15
+  "seen": 16
  },
  "TALA": {
   "domain": "www.wearetala.com",
@@ -3577,7 +3577,7 @@
  "TOMS Women's Footwear": {
   "domain": "www.toms.com",
   "gender_prior": "f",
-  "seen": 25
+  "seen": 26
  },
  "Tailoria": {
   "domain": "pinklily.com",
@@ -4102,7 +4102,7 @@
  "Xero Shoes": {
   "domain": "xeroshoes.com",
   "gender_prior": "m",
-  "seen": 17
+  "seen": 18
  },
  "Xhibition": {
   "domain": "www.xhibition.co",
@@ -4202,6 +4202,6 @@
  "secondfemale.com": {
   "domain": "secondfemale.com",
   "gender_prior": "f",
-  "seen": 28
+  "seen": 29
  }
 }

@@ -67,7 +67,7 @@
  "Adanola": {
   "domain": "adanola.com",
   "gender_prior": "f",
-  "seen": 54
+  "seen": 55
  },
  "Adidas": {
   "domain": "kith.com",
@@ -262,7 +262,7 @@
  "Andie": {
   "domain": "andieswim.com",
   "gender_prior": "f",
-  "seen": 10
+  "seen": 11
  },
  "Andie Swim": {
   "domain": "andieswim.com",
@@ -382,7 +382,7 @@
  "BB Exclusive": {
   "domain": "www.beginningboutique.com",
   "gender_prior": "f",
-  "seen": 199
+  "seen": 200
  },
  "BBC Ice Cream": {
   "domain": "bbcicecream.com",
@@ -437,7 +437,7 @@
  "Bather": {
   "domain": "bather.com",
   "gender_prior": "m",
-  "seen": 136
+  "seen": 137
  },
  "Battenwear": {
   "domain": "battenwear.com",
@@ -447,7 +447,7 @@
  "Baukjen": {
   "domain": "www.baukjen.com",
   "gender_prior": "f",
-  "seen": 73
+  "seen": 74
  },
  "Baukjen Womenswear": {
   "domain": "www.baukjen.com",
@@ -622,7 +622,7 @@
  "Bonobos": {
   "domain": "bonobos.com",
   "gender_prior": "m",
-  "seen": 52
+  "seen": 53
  },
  "Boody": {
   "domain": "boody.com",
@@ -657,7 +657,7 @@
  "Brandy Melville": {
   "domain": "us.brandymelville.com",
   "gender_prior": "f",
-  "seen": 128
+  "seen": 129
  },
  "Bridge & Burn": {
   "domain": "bridgeandburn.com",
@@ -722,7 +722,7 @@
  "Calvin Klein": {
   "domain": "messinahembry.com",
   "gender_prior": "m",
-  "seen": 55
+  "seen": 56
  },
  "Camilla and Marc": {
   "domain": "www.camillaandmarc.com",
@@ -922,7 +922,7 @@
  "Crop Shop Boutique": {
   "domain": "shopcsb.com",
   "gender_prior": "f",
-  "seen": 167
+  "seen": 168
  },
  "Cross Colours": {
   "domain": "crosscolours.com",
@@ -1287,7 +1287,7 @@
  "Farah": {
   "domain": "www.farah.co.uk",
   "gender_prior": "m",
-  "seen": 65
+  "seen": 66
  },
  "Farm Rio": {
   "domain": "www.farmrio.com",
@@ -1307,7 +1307,7 @@
  "Feature": {
   "domain": "feature.com",
   "gender_prior": "m",
-  "seen": 3
+  "seen": 4
  },
  "Female": {
   "domain": "www.madhappy.com",
@@ -1442,7 +1442,7 @@
  "Gabicci Classic": {
   "domain": "gabicci.com",
   "gender_prior": "m",
-  "seen": 1
+  "seen": 2
  },
  "Gap": {
   "domain": "www.depop.com",
@@ -1527,7 +1527,7 @@
  "Graphic Tees": {
   "domain": "vintage-threads.com",
   "gender_prior": "m",
-  "seen": 22
+  "seen": 23
  },
  "Grayers": {
   "domain": "grayers.com",
@@ -1677,12 +1677,12 @@
  "House of Sunny": {
   "domain": "houseofsunny.co.uk",
   "gender_prior": "f",
-  "seen": 77
+  "seen": 78
  },
  "Howler Brothers": {
   "domain": "howlerbros.com",
   "gender_prior": "m",
-  "seen": 86
+  "seen": 87
  },
  "Hudson": {
   "domain": "www.depop.com",
@@ -1792,7 +1792,7 @@
  "Jaded Man": {
   "domain": "jadedldn.com",
   "gender_prior": "m",
-  "seen": 26
+  "seen": 27
  },
  "Jaded Swim": {
   "domain": "jadedldn.com",
@@ -1887,7 +1887,7 @@
  "Kaiia The Label": {
   "domain": "kaiiathelabel.com",
   "gender_prior": "f",
-  "seen": 121
+  "seen": 122
  },
  "Kangol": {
   "domain": "www.rokit.co.uk",
@@ -1947,7 +1947,7 @@
  "Kivari": {
   "domain": "kivari.com.au",
   "gender_prior": "f",
-  "seen": 29
+  "seen": 30
  },
  "Knightsbridge": {
   "domain": "www.depop.com",
@@ -2012,7 +2012,7 @@
  "Lack of Color": {
   "domain": "www.lackofcolor.com",
   "gender_prior": "u",
-  "seen": 26
+  "seen": 27
  },
  "Lacoste": {
   "domain": "www.depop.com",
@@ -2397,7 +2397,7 @@
  "Namilia": {
   "domain": "namilia.com",
   "gender_prior": "f",
-  "seen": 47
+  "seen": 48
  },
  "Nautica": {
   "domain": "www.depop.com",
@@ -2417,7 +2417,7 @@
  "Nena and Pasadena": {
   "domain": "nenaandpasadena.com",
   "gender_prior": "m",
-  "seen": 5
+  "seen": 6
  },
  "Never Fully Dressed": {
   "domain": "neverfullydressed.com",
@@ -2577,7 +2577,7 @@
  "Omnes": {
   "domain": "omnes.com",
   "gender_prior": "f",
-  "seen": 27
+  "seen": 28
  },
  "Oner Active": {
   "domain": "oneractive.com",
@@ -2772,7 +2772,7 @@
  "Play": {
   "domain": "shop.doverstreetmarket.com",
   "gender_prior": "f",
-  "seen": 4
+  "seen": 5
  },
  "Pleasures": {
   "domain": "pleasuresnow.com",
@@ -2977,7 +2977,7 @@
  "Reason Clothing": {
   "domain": "reasonclothing.com",
   "gender_prior": "m",
-  "seen": 35
+  "seen": 36
  },
  "Rebellious Fashion": {
   "domain": "www.rebelliousfashion.co.uk",
@@ -3707,7 +3707,7 @@
  "Thrills": {
   "domain": "thrills.co",
   "gender_prior": "m",
-  "seen": 180
+  "seen": 181
  },
  "Thrills Co.": {
   "domain": "thrills.co",
@@ -3752,7 +3752,7 @@
  "Toms": {
   "domain": "www.toms.com",
   "gender_prior": "f",
-  "seen": 24
+  "seen": 25
  },
  "Topo Designs": {
   "domain": "topodesigns.com",
@@ -4183,6 +4183,11 @@
   "domain": "bdgastore.com",
   "gender_prior": "f",
   "seen": 5
+ },
+ "eric emanuel": {
+  "domain": "www.ericemanuel.com",
+  "gender_prior": "m",
+  "seen": 1
  },
  "https://www.3sixteen.com#organization": {
   "domain": "www.3sixteen.com",

@@ -82,7 +82,7 @@
  "Adobe Rose": {
   "domain": "www.thrifted.com",
   "gender_prior": "m",
-  "seen": 12
+  "seen": 13
  },
  "Adsum": {
   "domain": "www.adsumnyc.com",
@@ -187,7 +187,7 @@
  "All About Eve": {
   "domain": "allabouteve.com.au",
   "gender_prior": "f",
-  "seen": 38
+  "seen": 39
  },
  "All In Motion": {
   "domain": "www.depop.com",
@@ -437,7 +437,7 @@
  "Bather": {
   "domain": "bather.com",
   "gender_prior": "m",
-  "seen": 147
+  "seen": 148
  },
  "Battenwear": {
   "domain": "battenwear.com",
@@ -492,7 +492,7 @@
  "Beckett Simonon": {
   "domain": "www.beckettsimonon.com",
   "gender_prior": "m",
-  "seen": 26
+  "seen": 27
  },
  "Beginning Boutique": {
   "domain": "www.beginningboutique.com",
@@ -622,7 +622,7 @@
  "Bonobos": {
   "domain": "bonobos.com",
   "gender_prior": "m",
-  "seen": 63
+  "seen": 64
  },
  "Boody": {
   "domain": "boody.com",
@@ -657,7 +657,7 @@
  "Brandy Melville": {
   "domain": "us.brandymelville.com",
   "gender_prior": "f",
-  "seen": 139
+  "seen": 140
  },
  "Bridge & Burn": {
   "domain": "bridgeandburn.com",
@@ -722,7 +722,7 @@
  "Calvin Klein": {
   "domain": "messinahembry.com",
   "gender_prior": "m",
-  "seen": 66
+  "seen": 67
  },
  "Camilla and Marc": {
   "domain": "www.camillaandmarc.com",
@@ -832,7 +832,7 @@
  "Cleobella": {
   "domain": "cleobella.com",
   "gender_prior": "f",
-  "seen": 38
+  "seen": 39
  },
  "Coalatree": {
   "domain": "coalatree.com",
@@ -967,7 +967,7 @@
  "DL1961": {
   "domain": "www.dl1961.com",
   "gender_prior": "m",
-  "seen": 22
+  "seen": 23
  },
  "DTLR": {
   "domain": "www.dtlr.com",
@@ -1147,7 +1147,7 @@
  "Eberjey": {
   "domain": "eberjey.com",
   "gender_prior": "f",
-  "seen": 35
+  "seen": 36
  },
  "Echt": {
   "domain": "echt.com.au",
@@ -1287,7 +1287,7 @@
  "Farah": {
   "domain": "www.farah.co.uk",
   "gender_prior": "m",
-  "seen": 76
+  "seen": 77
  },
  "Farm Rio": {
   "domain": "www.farmrio.com",
@@ -1442,7 +1442,7 @@
  "Gabicci Classic": {
   "domain": "gabicci.com",
   "gender_prior": "m",
-  "seen": 9
+  "seen": 10
  },
  "Gap": {
   "domain": "www.depop.com",
@@ -1527,7 +1527,7 @@
  "Graphic Tees": {
   "domain": "vintage-threads.com",
   "gender_prior": "m",
-  "seen": 33
+  "seen": 34
  },
  "Grayers": {
   "domain": "grayers.com",
@@ -1732,7 +1732,7 @@
  "In The Style": {
   "domain": "www.inthestyle.com",
   "gender_prior": "f",
-  "seen": 30
+  "seen": 31
  },
  "Inc International Concepts": {
   "domain": "www.depop.com",
@@ -1887,7 +1887,7 @@
  "Kaiia The Label": {
   "domain": "kaiiathelabel.com",
   "gender_prior": "f",
-  "seen": 132
+  "seen": 133
  },
  "Kangol": {
   "domain": "www.rokit.co.uk",
@@ -1947,7 +1947,7 @@
  "Kivari": {
   "domain": "kivari.com.au",
   "gender_prior": "f",
-  "seen": 31
+  "seen": 32
  },
  "Knightsbridge": {
   "domain": "www.depop.com",
@@ -2022,7 +2022,7 @@
  "Ladies": {
   "domain": "www.thevintagetwin.com",
   "gender_prior": "f",
-  "seen": 31
+  "seen": 32
  },
  "Lady White Co": {
   "domain": "ladywhiteco.com",
@@ -2212,7 +2212,7 @@
  "Madhappy": {
   "domain": "www.madhappy.com",
   "gender_prior": "m",
-  "seen": 76
+  "seen": 77
  },
  "Magellan Sportswear": {
   "domain": "ragstock.com",
@@ -2232,7 +2232,7 @@
  "Malbon Golf": {
   "domain": "malbongolf.com",
   "gender_prior": "u",
-  "seen": 29
+  "seen": 30
  },
  "Marine Layer": {
   "domain": "www.marinelayer.com",
@@ -2577,7 +2577,7 @@
  "Omnes": {
   "domain": "omnes.com",
   "gender_prior": "f",
-  "seen": 34
+  "seen": 35
  },
  "Oner Active": {
   "domain": "oneractive.com",
@@ -2713,6 +2713,11 @@
   "domain": "www.peppermayo.com",
   "gender_prior": "f",
   "seen": 26
+ },
+ "Peppermayo Exclusive": {
+  "domain": "us.peppermayo.com",
+  "gender_prior": "f",
+  "seen": 1
  },
  "Percival": {
   "domain": "www.percivalclo.com",
@@ -3047,7 +3052,7 @@
  "Richer Poorer": {
   "domain": "andieswim.com",
   "gender_prior": "m",
-  "seen": 8
+  "seen": 9
  },
  "Rip Curl": {
   "domain": "www.ripcurl.com",
@@ -3162,7 +3167,7 @@
  "SOAR Running": {
   "domain": "www.soarrunning.com",
   "gender_prior": "m",
-  "seen": 129
+  "seen": 130
  },
  "SS26": {
   "domain": "akindofguise.com",
@@ -3302,7 +3307,7 @@
  "Set Active": {
   "domain": "setactive.co",
   "gender_prior": "f",
-  "seen": 149
+  "seen": 150
  },
  "Shein": {
   "domain": "www.depop.com",
@@ -3582,7 +3587,7 @@
  "Tailoria": {
   "domain": "pinklily.com",
   "gender_prior": "f",
-  "seen": 13
+  "seen": 14
  },
  "Talbots": {
   "domain": "www.depop.com",
@@ -3627,7 +3632,7 @@
  "The Critical Slide Society": {
   "domain": "thecriticalslidesociety.com",
   "gender_prior": "m",
-  "seen": 20
+  "seen": 21
  },
  "The Frankie Shop": {
   "domain": "thefrankieshop.com",
@@ -3707,7 +3712,7 @@
  "Thrills": {
   "domain": "thrills.co",
   "gender_prior": "m",
-  "seen": 188
+  "seen": 189
  },
  "Thrills Co.": {
   "domain": "thrills.co",
@@ -4102,7 +4107,7 @@
  "Xero Shoes": {
   "domain": "xeroshoes.com",
   "gender_prior": "m",
-  "seen": 25
+  "seen": 26
  },
  "Xhibition": {
   "domain": "www.xhibition.co",

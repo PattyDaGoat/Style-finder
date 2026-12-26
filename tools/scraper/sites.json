@@ -661,7 +661,7 @@
    "m": [
     "https://www.allbirds.com/collections/mens-apparel",
     "https://www.allbirds.com/collections/mens-active-shoes",
-    "https://www.allbirds.com/collections/mens-runner-nz-deals"
+    "https://www.allbirds.com/collections/mens-mizzles"
    ]
   },
   "entry_cursor": 1,
@@ -1613,13 +1613,6 @@
   },
   "entry_cursor": 1,
   "gender_source": "collection",
-  "health": {
-   "fail": 0,
-   "last": 1798047718.867173,
-   "last_found": 38,
-   "ok": 1,
-   "status": "ok"
-  },
   "host": "beckettsimonon.com",
   "note": "found by find_brands.py \u2014 footwear"
  },
@@ -1823,14 +1816,14 @@
     "https://birdsofcondor.com/collections/mens-t-shirts"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 4,
-   "last": 1797404326.06683,
+   "last": 1798054981.738356,
    "last_found": 1,
    "note": "no products found on the page",
-   "ok": 17,
+   "ok": 18,
    "status": "ok"
   },
   "host": "birdsofcondor.com",
@@ -1874,8 +1867,16 @@
     "https://birdwell.com/collections/last-wave-mens"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 3,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798055025.1404374,
+   "last_found": 8,
+   "note": "rate-limited (429) \u2014 stopping this shop for now",
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "birdwell.com",
   "note": "auto-discovered"
  },
@@ -1893,8 +1894,15 @@
     "https://www.birdwell.com/collections/last-wave-mens"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798055091.5172303,
+   "last_found": 71,
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "www.birdwell.com",
   "note": "auto-discovered"
  },
@@ -1912,14 +1920,14 @@
     "https://www.blundstone.com/collections/mens-our-leathers"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797404638.3355703,
-   "last_found": 2,
+   "last": 1798055222.3459044,
+   "last_found": 1,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 8,
+   "ok": 9,
    "status": "ok"
   },
   "host": "www.blundstone.com",
@@ -1935,8 +1943,16 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 2,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798055302.2495515,
+   "last_found": 60,
+   "note": "rate-limited (429) \u2014 stopping this shop for now",
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "boandtee.com",
   "note": "auto-discovered"
  },
@@ -1980,11 +1996,11 @@
     "https://bode.com/collections/mens-outerwear"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
-   "fail": 1,
-   "last": 1797445415.3714373,
+   "fail": 2,
+   "last": 1798055388.2770483,
    "last_found": 0,
    "ok": 1,
    "status": "blocked"
@@ -2006,13 +2022,13 @@
     "https://bdgastore.com/collections/mens-tops"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797445498.0678108,
-   "last_found": 48,
-   "ok": 2,
+   "last": 1798055472.422886,
+   "last_found": 33,
+   "ok": 3,
    "status": "ok"
   },
   "host": "bdgastore.com",
@@ -2032,13 +2048,13 @@
     "https://bodyglove.com/collections/mens-fullsuits"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797445619.618825,
-   "last_found": 93,
-   "ok": 11,
+   "last": 1798055592.223881,
+   "last_found": 49,
+   "ok": 12,
    "status": "ok"
   },
   "host": "bodyglove.com",
@@ -2054,14 +2070,14 @@
     "https://bonobos.com/collections/mens-slim-fit-jeans"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797445678.3857484,
-   "last_found": 55,
+   "last": 1798055817.0926735,
+   "last_found": 59,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 6,
+   "ok": 7,
    "status": "ok"
   },
   "host": "bonobos.com",
@@ -2108,13 +2124,13 @@
     "https://bornprimitive.com/collections/mens-tops"
    ]
   },
-  "entry_cursor": 5,
+  "entry_cursor": 1,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797445799.3566034,
-   "last_found": 35,
-   "ok": 2,
+   "last": 1798055958.7844794,
+   "last_found": 71,
+   "ok": 3,
    "status": "ok"
   },
   "host": "bornprimitive.com",
@@ -2174,7 +2190,7 @@
    ],
    "m": []
   },
-  "entry_cursor": 2,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
@@ -2200,14 +2216,14 @@
     "https://bridgeandburn.com/collections/mens-at-home-comfort"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797445970.7009346,
-   "last_found": 36,
+   "last": 1798080990.737646,
+   "last_found": 45,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 12,
+   "ok": 13,
    "status": "ok"
   },
   "host": "bridgeandburn.com",
@@ -2225,13 +2241,13 @@
     "https://www.brixton.com/collections/all-mens-product"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797446168.2479663,
-   "last_found": 37,
-   "ok": 8,
+   "last": 1798081172.9616857,
+   "last_found": 67,
+   "ok": 9,
    "status": "ok"
   },
   "host": "www.brixton.com",
@@ -2250,14 +2266,14 @@
     "https://brunotti.com/collections/men-new-arrivals"
    ]
   },
-  "entry_cursor": 3,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797446215.772962,
-   "last_found": 34,
+   "last": 1798081230.9648542,
+   "last_found": 29,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 4,
+   "ok": 5,
    "status": "ok"
   },
   "host": "brunotti.com",
@@ -2275,14 +2291,14 @@
     "https://www.buddylove.com/collections/mens"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797446302.7081614,
-   "last_found": 25,
+   "last": 1798081332.3040001,
+   "last_found": 50,
    "note": "no products found on the page",
-   "ok": 5,
+   "ok": 6,
    "status": "ok"
   },
   "host": "www.buddylove.com",
@@ -2298,13 +2314,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1796412495.7277734,
+   "last": 1798081469.0237048,
    "last_found": 117,
-   "ok": 1,
+   "ok": 2,
    "status": "ok"
   },
   "host": "buffbunny.com",
@@ -2320,14 +2336,14 @@
     "https://buttergoods.com/collections/hats"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797451414.2389252,
-   "last_found": 118,
+   "last": 1798081588.668001,
+   "last_found": 119,
    "note": "no products found on the page",
-   "ok": 5,
+   "ok": 6,
    "status": "ok"
   },
   "host": "buttergoods.com",
@@ -2347,13 +2363,13 @@
     "https://cdlp.com/collections/mens-tops-multipacks"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797451504.3100245,
+   "last": 1798081713.3523545,
    "last_found": 46,
-   "ok": 1,
+   "ok": 2,
    "status": "ok"
   },
   "host": "cdlp.com",
@@ -2371,9 +2387,9 @@
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797451543.79999,
-   "last_found": 14,
-   "ok": 3,
+   "last": 1798081752.2820728,
+   "last_found": 13,
+   "ok": 4,
    "status": "ok"
   },
   "host": "cherryla.com",
@@ -2414,14 +2430,14 @@
     "https://messinahembry.com/collections/mens-adidas"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 1,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797451611.8008692,
-   "last_found": 56,
+   "last": 1798081796.9986563,
+   "last_found": 48,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 2,
+   "ok": 3,
    "status": "ok"
   },
   "host": "messinahembry.com",
@@ -2437,13 +2453,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797451712.083402,
+   "last": 1798081902.6077042,
    "last_found": 3,
-   "ok": 1,
+   "ok": 2,
    "status": "ok"
   },
   "host": "www.camillaandmarc.com",
@@ -2463,13 +2479,13 @@
     "https://campbrandgoods.com/collections/all-mens-apparel-and-accessories"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797451779.7925613,
-   "last_found": 39,
-   "ok": 1,
+   "last": 1798081968.9736724,
+   "last_found": 40,
+   "ok": 2,
    "status": "ok"
   },
   "host": "campbrandgoods.com",
@@ -2487,7 +2503,7 @@
     "https://us.carhartt-wip.com/en/men/clothing/pants"
    ]
   },
-  "entry_cursor": 3,
+  "entry_cursor": 0,
   "health": {
    "fail": 4,
    "last": 1797451845.7690873,
@@ -2512,14 +2528,14 @@
     "https://casablancaparis.com/collections/mens-t-shirts"
    ]
   },
-  "entry_cursor": 3,
+  "entry_cursor": 5,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797451973.7741947,
-   "last_found": 36,
+   "last": 1798113469.57979,
+   "last_found": 27,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 13,
+   "ok": 14,
    "status": "ok"
   },
   "host": "casablancaparis.com",
@@ -2539,13 +2555,13 @@
     "https://www.champion.com/collections/mens-back-to-campus-essentials"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797452072.548793,
-   "last_found": 76,
-   "ok": 6,
+   "last": 1798113601.208671,
+   "last_found": 75,
+   "ok": 7,
    "status": "ok"
   },
   "host": "www.champion.com",
@@ -2563,9 +2579,9 @@
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797452110.594985,
-   "last_found": 14,
-   "ok": 2,
+   "last": 1798113642.5775838,
+   "last_found": 13,
+   "ok": 3,
    "status": "ok"
   },
   "host": "www.cherryla.com",
@@ -2628,13 +2644,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797452195.781773,
-   "last_found": 3,
-   "ok": 2,
+   "last": 1798113728.9792624,
+   "last_found": 10,
+   "ok": 3,
    "status": "ok"
   },
   "host": "ciaolucia.com",
@@ -2650,14 +2666,14 @@
     "https://cieleathletics.com/collections/ciele-athletics-products-no-compare-at-price"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797452260.6332636,
+   "last": 1798113875.653944,
    "last_found": 46,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 10,
+   "ok": 11,
    "status": "ok"
   },
   "host": "cieleathletics.com",
@@ -2677,10 +2693,10 @@
   "gender_source": "collection",
   "health": {
    "fail": 2,
-   "last": 1797452305.038395,
+   "last": 1798113921.9291847,
    "last_found": 46,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 18,
+   "ok": 19,
    "status": "ok"
   },
   "host": "www.clae.com",
@@ -2696,8 +2712,15 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "prior",
+  "health": {
+   "fail": 0,
+   "last": 1798114083.5301394,
+   "last_found": 43,
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "cleobella.com",
   "note": "auto-discovered"
  },
@@ -2715,13 +2738,13 @@
     "https://coalatree.com/collections/mens-sweatshirts-hoodies"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797469358.8967624,
-   "last_found": 23,
-   "ok": 3,
+   "last": 1798114151.883148,
+   "last_found": 9,
+   "ok": 4,
    "status": "ok"
   },
   "host": "coalatree.com",
@@ -2732,20 +2755,13 @@
   "entries": {
    "f": [],
    "m": [
-    "https://colebuxton.com/collections/bestsellers",
     "https://colebuxton.com/collections/skate-shoes",
+    "https://colebuxton.com/collections/bestsellers",
     "https://colebuxton.com/collections/all"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "prior",
-  "health": {
-   "fail": 0,
-   "last": 1797469507.302301,
-   "last_found": 80,
-   "ok": 2,
-   "status": "ok"
-  },
   "host": "colebuxton.com",
   "note": "auto-discovered"
  },
@@ -2763,13 +2779,13 @@
     "https://colorfulstandard.com/collections/mens-organic-cotton-merino-wool-tops"
    ]
   },
-  "entry_cursor": 5,
+  "entry_cursor": 1,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797469634.3242486,
-   "last_found": 98,
-   "ok": 1,
+   "last": 1798114353.7397609,
+   "last_found": 85,
+   "ok": 2,
    "status": "ok"
   },
   "host": "colorfulstandard.com",
@@ -2789,7 +2805,7 @@
     "https://communityclothing.co.uk/collections/mens-jersey"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
@@ -2843,14 +2859,14 @@
     "https://coneyislandpicnic.com/collections/mens-collection"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 3,
-   "last": 1797469734.9567626,
+   "last": 1798133170.3313532,
    "last_found": 48,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 19,
+   "ok": 20,
    "status": "ok"
   },
   "host": "coneyislandpicnic.com",
@@ -2866,13 +2882,13 @@
     "https://www.corridornyc.com/collections/tops"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797469864.3393543,
-   "last_found": 46,
-   "ok": 7,
+   "last": 1798133303.2154982,
+   "last_found": 35,
+   "ok": 8,
    "status": "ok"
   },
   "host": "www.corridornyc.com",
@@ -2917,8 +2933,15 @@
     "https://www.cotopaxi.com/collections/fall-2024-mens"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798133483.298994,
+   "last_found": 63,
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "www.cotopaxi.com",
   "note": "auto-discovered"
  },
@@ -2935,13 +2958,13 @@
     "https://cozyearth.com/collections/mens-best-sellers"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797470137.1889331,
-   "last_found": 41,
-   "ok": 9,
+   "last": 1798133627.848464,
+   "last_found": 32,
+   "ok": 10,
    "status": "ok"
   },
   "host": "cozyearth.com",
@@ -2957,14 +2980,14 @@
     "https://criquetshirts.com/collections/view-all-men"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 1,
-   "last": 1797470232.0622106,
-   "last_found": 29,
+   "last": 1798133732.685149,
+   "last_found": 27,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 33,
+   "ok": 34,
    "status": "ok"
   },
   "host": "criquetshirts.com",
@@ -2980,14 +3003,14 @@
     "https://crooksncastles.com/collections/tops"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 4,
-   "last": 1797470287.8294005,
-   "last_found": 28,
+   "last": 1798133803.6494646,
+   "last_found": 35,
    "note": "no products found on the page; no products found on the page",
-   "ok": 12,
+   "ok": 13,
    "status": "ok"
   },
   "host": "crooksncastles.com",
@@ -3004,6 +3027,13 @@
   },
   "entry_cursor": 0,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798133926.138155,
+   "last_found": 104,
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "shopcsb.com",
   "note": "auto-discovered"
  },
@@ -3017,14 +3047,14 @@
    ],
    "m": []
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 1,
-   "last": 1797493528.7316113,
-   "last_found": 11,
+   "last": 1798133985.5392368,
+   "last_found": 17,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 46,
+   "ok": 47,
    "status": "ok"
   },
   "host": "crosscolours.com",
@@ -3040,13 +3070,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797493626.3175433,
-   "last_found": 15,
-   "ok": 2,
+   "last": 1798134111.5461438,
+   "last_found": 21,
+   "ok": 3,
    "status": "ok"
   },
   "host": "www.cue.cc",
@@ -3066,14 +3096,14 @@
     "https://cutsclothing.com/collections/mens-alpha-sizing-review"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797493670.6427999,
-   "last_found": 10,
-   "note": "no products found on the page",
-   "ok": 3,
+   "last": 1798134159.445542,
+   "last_found": 36,
+   "note": "nav failed: Page.goto: net::ERR_FAILED at https://cutsclothing.com/collections/klaviyo-mens-non-alpha",
+   "ok": 4,
    "status": "ok"
   },
   "host": "cutsclothing.com",
@@ -3091,10 +3121,10 @@
   "gender_source": "collection",
   "health": {
    "fail": 3,
-   "last": 1797493700.1944978,
+   "last": 1798134191.159628,
    "last_found": 8,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 104,
+   "ok": 105,
    "status": "ok"
   },
   "host": "www.cuyana.com",
@@ -3114,7 +3144,7 @@
     "https://dfyne.com/collections/best-sellers-mens"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
@@ -3141,14 +3171,14 @@
     "https://us.dfyne.com/collections/best-sellers-mens"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797493839.3874865,
+   "last": 1798141262.5298908,
    "last_found": 60,
    "note": "no products found on the page",
-   "ok": 79,
+   "ok": 80,
    "status": "ok"
   },
   "host": "us.dfyne.com",
@@ -3168,14 +3198,14 @@
     "https://www.dl1961.com/collections/mens-best-sellers"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
   "health": {
    "fail": 3,
-   "last": 1797494076.0873716,
-   "last_found": 15,
+   "last": 1798141596.3544018,
+   "last_found": 19,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 115,
+   "ok": 116,
    "status": "ok"
   },
   "host": "www.dl1961.com",
@@ -3218,13 +3248,13 @@
     "https://www.dtlr.com/collections/mens-apparel"
    ]
   },
-  "entry_cursor": 5,
+  "entry_cursor": 1,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797494277.085245,
-   "last_found": 103,
-   "ok": 1,
+   "last": 1798141729.698187,
+   "last_found": 81,
+   "ok": 2,
    "status": "ok"
   },
   "host": "www.dtlr.com",
@@ -3242,9 +3272,9 @@
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797494303.6217659,
-   "last_found": 8,
-   "ok": 125,
+   "last": 1798141755.7579606,
+   "last_found": 12,
+   "ok": 126,
    "status": "ok"
   },
   "host": "dailypaperclothing.com",
@@ -3260,13 +3290,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797494392.8452957,
-   "last_found": 68,
-   "ok": 2,
+   "last": 1798141840.8113701,
+   "last_found": 54,
+   "ok": 3,
    "status": "ok"
   },
   "host": "www.daisystreet.co.uk",
@@ -3284,9 +3314,9 @@
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797494472.0856516,
-   "last_found": 27,
-   "ok": 12,
+   "last": 1798141903.5258462,
+   "last_found": 22,
+   "ok": 13,
    "status": "ok"
   },
   "host": "damsonmadder.com",
@@ -3306,14 +3336,14 @@
     "https://dandydelmar.com/collections/mens-leisure-wear"
    ]
   },
-  "entry_cursor": 3,
+  "entry_cursor": 5,
   "gender_source": "collection",
   "health": {
    "fail": 3,
-   "last": 1797526406.1121392,
-   "last_found": 96,
+   "last": 1798142028.6792006,
+   "last_found": 72,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 16,
+   "ok": 17,
    "status": "ok"
   },
   "host": "dandydelmar.com",
@@ -3377,14 +3407,14 @@
     "https://deltoroshoes.com/collections/all-mens-footwear"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797526471.6371095,
-   "last_found": 48,
+   "last": 1798142137.2332177,
+   "last_found": 34,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 3,
+   "ok": 4,
    "status": "ok"
   },
   "host": "deltoroshoes.com",
@@ -3400,15 +3430,15 @@
     "https://denimtears.com/collections/sweats-old-ba616a"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_note": "no women's collection on the whole site and 0/100 womenswear in a sample",
   "gender_source": "inferred",
   "health": {
    "fail": 9,
-   "last": 1797526521.7324739,
+   "last": 1798142180.4157794,
    "last_found": 1,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 13,
+   "ok": 14,
    "status": "ok"
   },
   "host": "denimtears.com",
@@ -3428,7 +3458,7 @@
     "https://us.deuscustoms.com/collections/season-sp22-mens"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 1,
@@ -3470,20 +3500,12 @@
    "f": [
     "https://dimemtl.com/collections/women",
     "https://dimemtl.com/collections/women-tops",
-    "https://dimemtl.com/collections/holiday-25-women"
+    "https://dimemtl.com/collections/boxing-day-50-women"
    ],
    "m": []
   },
   "entry_cursor": 0,
   "gender_source": "collection",
-  "health": {
-   "fail": 1,
-   "last": 1785185701.7109773,
-   "last_found": 0,
-   "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 0,
-   "status": "blocked"
-  },
   "host": "dimemtl.com",
   "note": "auto-discovered"
  },
@@ -3497,8 +3519,15 @@
    ],
    "m": []
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "prior",
+  "health": {
+   "fail": 0,
+   "last": 1798166955.4356265,
+   "last_found": 58,
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "dissh.com",
   "note": "auto-discovered"
  },
@@ -3516,14 +3545,14 @@
     "https://districtvision.com/collections/mens-tees"
    ]
   },
-  "entry_cursor": 3,
+  "entry_cursor": 5,
   "gender_source": "collection",
   "health": {
    "fail": 1,
-   "last": 1797526740.6757042,
-   "last_found": 83,
+   "last": 1798167055.3293502,
+   "last_found": 57,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 15,
+   "ok": 16,
    "status": "ok"
   },
   "host": "districtvision.com",
@@ -3534,12 +3563,12 @@
   "entries": {
    "f": [
     "https://www.disturbia.co.uk/collections/all-womens",
-    "https://www.disturbia.co.uk/collections/all-womens-uk-8",
-    "https://www.disturbia.co.uk/collections/womens-new"
+    "https://www.disturbia.co.uk/collections/womens-new",
+    "https://www.disturbia.co.uk/collections/all-womens-uk-6"
    ],
    "m": []
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "host": "www.disturbia.co.uk",
   "note": "auto-discovered"
@@ -3549,8 +3578,8 @@
   "entries": {
    "f": [
     "https://shop.doverstreetmarket.com/collections/play-ladies",
-    "https://shop.doverstreetmarket.com/collections/simone-rocha-womens",
-    "https://shop.doverstreetmarket.com/collections/jewellery-space-womens"
+    "https://shop.doverstreetmarket.com/collections/jewellery-space-womens",
+    "https://shop.doverstreetmarket.com/collections/simone-rocha-womens"
    ],
    "m": [
     "https://shop.doverstreetmarket.com/collections/all-mens",
@@ -3558,9 +3587,17 @@
     "https://shop.doverstreetmarket.com/collections/view-all-mens-jewellery-1"
    ]
   },
-  "entry_cursor": 3,
+  "entry_cursor": 5,
   "gender_note": "found only men's collections by name; the shop also lists women's ones, so its general collections are registered for that side as a guess",
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798167304.907222,
+   "last_found": 27,
+   "note": "no products found on the page",
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "shop.doverstreetmarket.com",
   "note": "found by find_brands.py \u2014 designer"
  },
@@ -3627,10 +3664,10 @@
   "gender_source": "collection",
   "health": {
    "fail": 1,
-   "last": 1797527047.4293942,
+   "last": 1798167369.9421647,
    "last_found": 23,
    "note": "no products found on the page",
-   "ok": 15,
+   "ok": 16,
    "status": "ok"
   },
   "host": "dumbgood.com",
@@ -3650,14 +3687,14 @@
     "https://duvindesign.com/collections/spring-25"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 5,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797527090.417083,
+   "last": 1798167410.039601,
    "last_found": 24,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 1,
+   "ok": 2,
    "status": "ok"
   },
   "host": "duvindesign.com",
@@ -3673,14 +3710,14 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 1,
-   "last": 1797527170.2574785,
-   "last_found": 5,
+   "last": 1798167469.6532533,
+   "last_found": 1,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 4,
+   "ok": 5,
    "status": "ok"
   },
   "host": "shopdoen.com",
@@ -3700,14 +3737,14 @@
     "https://eastsidegolf.com/collections/mens-hoodies"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 1,
-   "last": 1797527286.518386,
-   "last_found": 22,
+   "last": 1798167602.5464628,
+   "last_found": 26,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 2,
+   "ok": 3,
    "status": "ok"
   },
   "host": "eastsidegolf.com",
@@ -3727,14 +3764,14 @@
     "https://eberjey.com/collections/mens-lounge"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1795489950.012272,
-   "last_found": 49,
+   "last": 1798167715.7620175,
+   "last_found": 41,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 17,
+   "ok": 18,
    "status": "ok"
   },
   "host": "eberjey.com",
@@ -3754,13 +3791,13 @@
     "https://echt.com.au/collections/july-frenzy-mens-2021"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1796506210.3483403,
-   "last_found": 23,
-   "ok": 3,
+   "last": 1798167763.528072,
+   "last_found": 8,
+   "ok": 4,
    "status": "ok"
   },
   "host": "echt.com.au",
@@ -3776,7 +3813,7 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 2,
   "gender_source": "prior",
   "health": {
    "fail": 0,
@@ -3845,14 +3882,14 @@
     "https://ericemanuel.com/collections/all"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797532905.2182727,
-   "last_found": 116,
+   "last": 1798199292.792133,
+   "last_found": 82,
    "note": "no products found on the page",
-   "ok": 40,
+   "ok": 41,
    "status": "ok"
   },
   "host": "ericemanuel.com",
@@ -3872,13 +3909,13 @@
     "https://www.everlane.com/collections/mens-tshirts"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797533025.8239136,
-   "last_found": 101,
-   "ok": 4,
+   "last": 1798199477.1438265,
+   "last_found": 113,
+   "ok": 5,
    "status": "ok"
   },
   "host": "www.everlane.com",
@@ -3898,14 +3935,14 @@
     "https://extrabutterny.com/collections/260_ftw_apr23"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_note": "no women's collection on the whole site and 2/100 womenswear in a sample; entered via its largest collections",
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797533280.7920368,
-   "last_found": 96,
-   "ok": 2,
+   "last": 1798199709.752439,
+   "last_found": 108,
+   "ok": 3,
    "status": "ok"
   },
   "host": "extrabutterny.com",
@@ -3921,13 +3958,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797533557.3989773,
-   "last_found": 19,
-   "ok": 2,
+   "last": 1798199980.1920407,
+   "last_found": 58,
+   "ok": 3,
    "status": "ok"
   },
   "host": "farmrio.com",
@@ -3947,13 +3984,13 @@
     "https://fahertybrand.com/collections/mens-accessories"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797533697.351138,
-   "last_found": 48,
-   "ok": 1,
+   "last": 1798200102.2981246,
+   "last_found": 93,
+   "ok": 2,
    "status": "ok"
   },
   "host": "fahertybrand.com",
@@ -3969,8 +4006,15 @@
     "https://fairharborclothing.com/collections/friends-family-mens-tops"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798200252.2947512,
+   "last_found": 109,
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "fairharborclothing.com",
   "note": "auto-discovered"
  },
@@ -4007,7 +4051,7 @@
     "https://www.farah.co.uk/collections/clothing"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 1,
   "gender_source": "collection",
   "health": {
    "fail": 1,
@@ -4030,13 +4074,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797548989.4330928,
-   "last_found": 19,
-   "ok": 2,
+   "last": 1798219553.0896251,
+   "last_found": 62,
+   "ok": 3,
    "status": "ok"
   },
   "host": "www.farmrio.com",
@@ -4056,13 +4100,13 @@
     "https://fearofgod.com/collections/essentials-2025"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797549114.1160278,
-   "last_found": 76,
-   "ok": 9,
+   "last": 1798219675.0168347,
+   "last_found": 79,
+   "ok": 10,
    "status": "ok"
   },
   "host": "fearofgod.com",
@@ -4080,14 +4124,14 @@
     "https://feature.com/collections/all"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_note": "guessed menswear (only 0% dresses and 17% read womenswear); registered as a prior, so any evidence on a piece overrides it",
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797549264.4524813,
-   "last_found": 66,
-   "ok": 2,
+   "last": 1798219813.5601068,
+   "last_found": 67,
+   "ok": 3,
    "status": "ok"
   },
   "host": "feature.com",
@@ -4155,8 +4199,15 @@
     "https://florencemarinex.com/collections/mens-wetsuits"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798219866.795893,
+   "last_found": 5,
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "florencemarinex.com",
   "note": "auto-discovered"
  },
@@ -4174,13 +4225,13 @@
     "https://www.folkclothing.com/collections/trousers"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797549441.8048139,
-   "last_found": 9,
-   "ok": 1,
+   "last": 1798220149.4434521,
+   "last_found": 49,
+   "ok": 2,
    "status": "ok"
   },
   "host": "www.folkclothing.com",
@@ -4223,7 +4274,7 @@
     "https://www.frankandoak.com/collections/mens-shirts"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
@@ -4295,13 +4346,13 @@
     "https://freeflyapparel.com/collections/mens-tops"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1795554189.3741066,
-   "last_found": 97,
-   "ok": 1,
+   "last": 1798227589.1318564,
+   "last_found": 103,
+   "ok": 2,
    "status": "ok"
   },
   "host": "freeflyapparel.com",
@@ -4340,13 +4391,14 @@
     "https://frescobolcarioca.com/collections/monochrome-edit-1"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797577911.453023,
-   "last_found": 17,
-   "ok": 2,
+   "last": 1798227652.775526,
+   "last_found": 19,
+   "note": "rate-limited (429) \u2014 stopping this shop for now",
+   "ok": 3,
    "status": "ok"
   },
   "host": "frescobolcarioca.com",
@@ -4362,13 +4414,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797578132.2068539,
-   "last_found": 39,
-   "ok": 3,
+   "last": 1798227914.472474,
+   "last_found": 48,
+   "ok": 4,
    "status": "ok"
   },
   "host": "freshcleantees.com",
@@ -4384,14 +4436,14 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 1,
-   "last": 1797578356.7170453,
-   "last_found": 39,
+   "last": 1798228178.6846921,
+   "last_found": 48,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 15,
+   "ok": 16,
    "status": "ok"
   },
   "host": "freshcleanthreads.com",
@@ -4407,13 +4459,13 @@
     "https://gx1000.com/collections/products"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797578440.4414825,
-   "last_found": 110,
-   "ok": 16,
+   "last": 1798228272.7458248,
+   "last_found": 113,
+   "ok": 17,
    "status": "ok"
   },
   "host": "gx1000.com",
@@ -4429,7 +4481,7 @@
     "https://www.gabicci.com/collections/shop-all"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "prior",
   "health": {
    "fail": 0,
@@ -4451,13 +4503,13 @@
     "https://gabicci.com/collections/shop-all"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797578670.2706227,
-   "last_found": 106,
-   "ok": 2,
+   "last": 1798241674.5869486,
+   "last_found": 101,
+   "ok": 3,
    "status": "ok"
   },
   "host": "gabicci.com",
@@ -4503,10 +4555,10 @@
   "entry_cursor": 0,
   "health": {
    "fail": 1,
-   "last": 1797578713.2863858,
+   "last": 1798241719.4532785,
    "last_found": 2,
    "note": "no products found on the page; no products found on the page",
-   "ok": 19,
+   "ok": 20,
    "status": "ok"
   },
   "host": "www.gap.com",
@@ -4522,14 +4574,14 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797578795.8072772,
-   "last_found": 24,
+   "last": 1798241779.7645926,
+   "last_found": 48,
    "note": "no products found on the page",
-   "ok": 16,
+   "ok": 17,
    "status": "ok"
   },
   "host": "ghospell.com",
@@ -4612,13 +4664,13 @@
     "https://globebrand.com/collections/end-of-season"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1795569484.3815522,
-   "last_found": 83,
-   "ok": 13,
+   "last": 1798241933.610765,
+   "last_found": 53,
+   "ok": 14,
    "status": "ok"
   },
   "host": "globebrand.com",
@@ -4684,14 +4736,14 @@
     "https://gramicci.com/collections/mens-accessories"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797603777.42936,
-   "last_found": 32,
+   "last": 1798242009.4902463,
+   "last_found": 51,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 3,
+   "ok": 4,
    "status": "ok"
   },
   "host": "gramicci.com",
@@ -4707,14 +4759,14 @@
     "https://vintage-threads.com/collections/mens"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797603825.6461365,
-   "last_found": 29,
+   "last": 1798242055.364899,
+   "last_found": 2,
    "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 6,
+   "ok": 7,
    "status": "ok"
   },
   "host": "vintage-threads.com",
@@ -4784,14 +4836,14 @@
     "https://www.gymking.com/collections/mens-tracksuit-bottoms"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797603890.4175508,
-   "last_found": 2,
+   "last": 1798242181.3188567,
+   "last_found": 74,
    "note": "no products found on the page",
-   "ok": 2,
+   "ok": 3,
    "status": "ok"
   },
   "host": "www.gymking.com",
@@ -4832,13 +4884,13 @@
     "https://hylete.com/collections/men-tops"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797603976.6097298,
-   "last_found": 90,
-   "ok": 8,
+   "last": 1798242241.5055022,
+   "last_found": 40,
+   "ok": 9,
    "status": "ok"
   },
   "host": "hylete.com",
@@ -4854,9 +4906,17 @@
     "https://hellstar.com/collections/hoodies-crewnecks"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 1,
   "gender_note": "no women's collection on the whole site and 2/100 womenswear in a sample",
   "gender_source": "prior",
+  "health": {
+   "fail": 0,
+   "last": 1798242286.3401926,
+   "last_found": 47,
+   "note": "rate-limited (429) \u2014 stopping this shop for now",
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "hellstar.com",
   "note": "found by find_brands.py \u2014 streetwear"
  },
@@ -4899,9 +4959,9 @@
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797604139.823369,
+   "last": 1798242349.1322744,
    "last_found": 43,
-   "ok": 17,
+   "ok": 18,
    "status": "ok"
   },
   "host": "hikerkind.com",
@@ -4944,14 +5004,14 @@
     "https://www.homecore.com/collections/collection-homme"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797604224.8204226,
-   "last_found": 3,
+   "last": 1798242432.9669542,
+   "last_found": 35,
    "note": "no products found on the page",
-   "ok": 8,
+   "ok": 9,
    "status": "ok"
   },
   "host": "www.homecore.com",
@@ -4962,8 +5022,8 @@
   "entries": {
    "f": [
     "https://houseofsunny.co.uk/collections/womens-clothing",
-    "https://houseofsunny.co.uk/collections/new-womens-tops",
-    "https://houseofsunny.co.uk/collections/womens-knitwear"
+    "https://houseofsunny.co.uk/collections/womens-new-in",
+    "https://houseofsunny.co.uk/collections/new-womens-tops"
    ],
    "m": [
     "https://houseofsunny.co.uk/collections/all-mens",
@@ -4971,16 +5031,8 @@
     "https://houseofsunny.co.uk/collections/collections-mens-aw25-fashion"
    ]
   },
-  "entry_cursor": 3,
+  "entry_cursor": 4,
   "gender_source": "collection",
-  "health": {
-   "fail": 0,
-   "last": 1797604290.4184566,
-   "last_found": 4,
-   "note": "no products found on the page",
-   "ok": 1,
-   "status": "ok"
-  },
   "host": "houseofsunny.co.uk",
   "note": "auto-discovered"
  },
@@ -4994,7 +5046,7 @@
     "https://howlerbros.com/collections/mens-t-shirts"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
@@ -5019,13 +5071,13 @@
     "https://hufworldwide.com/collections/mens-t-shirts"
    ]
   },
-  "entry_cursor": 3,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797604643.545326,
-   "last_found": 112,
-   "ok": 2,
+   "last": 1798271365.3590047,
+   "last_found": 58,
+   "ok": 3,
    "status": "ok"
   },
   "host": "hufworldwide.com",
@@ -5041,13 +5093,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797604703.0872896,
-   "last_found": 46,
-   "ok": 1,
+   "last": 1798271407.5875676,
+   "last_found": 15,
+   "ok": 2,
    "status": "ok"
   },
   "host": "www.inthestyle.com",
@@ -5065,8 +5117,15 @@
     "https://ironandresin.com/collections/headwear-hats-beanies"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798271482.4783254,
+   "last_found": 23,
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "ironandresin.com",
   "note": "auto-discovered"
  },
@@ -5105,12 +5164,12 @@
     "https://www.jcrew.com/plp/mens/categories/clothing/sweaters"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "health": {
    "fail": 0,
-   "last": 1796597938.5242038,
-   "last_found": 45,
-   "ok": 21,
+   "last": 1798271621.7327893,
+   "last_found": 42,
+   "ok": 22,
    "status": "ok"
   },
   "host": "www.jcrew.com",
@@ -5130,13 +5189,13 @@
     "https://www.jackerwin.com/collections/mens-new-arrivals"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 4,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797611406.354268,
-   "last_found": 44,
-   "ok": 4,
+   "last": 1798271702.475466,
+   "last_found": 32,
+   "ok": 5,
    "status": "ok"
   },
   "host": "www.jackerwin.com",
@@ -5156,13 +5215,13 @@
     "https://www.jadedldn.com/collections/cargos"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797611525.0269818,
-   "last_found": 86,
-   "ok": 2,
+   "last": 1798271810.6228404,
+   "last_found": 61,
+   "ok": 3,
    "status": "ok"
   },
   "host": "www.jadedldn.com",
@@ -5182,13 +5241,13 @@
     "https://jadedldn.com/collections/cargos"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797611651.0595973,
-   "last_found": 84,
-   "ok": 2,
+   "last": 1798271931.880261,
+   "last_found": 74,
+   "ok": 3,
    "status": "ok"
   },
   "host": "jadedldn.com",
@@ -5204,13 +5263,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797611761.0440848,
-   "last_found": 15,
-   "ok": 1,
+   "last": 1798272031.9640532,
+   "last_found": 10,
+   "ok": 2,
    "status": "ok"
   },
   "host": "janessaleone.com",
@@ -5230,13 +5289,13 @@
     "https://janji.com/collections/mens-outerwear"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 0,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797611874.9583304,
-   "last_found": 40,
-   "ok": 5,
+   "last": 1798272153.9118443,
+   "last_found": 29,
+   "ok": 6,
    "status": "ok"
   },
   "host": "janji.com",
@@ -5274,13 +5333,13 @@
     "https://jettylife.com/collections/group-mens-garwood-s26"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797611948.7511537,
-   "last_found": 20,
-   "ok": 16,
+   "last": 1798272233.506204,
+   "last_found": 19,
+   "ok": 17,
    "status": "ok"
   },
   "host": "jettylife.com",
@@ -5296,13 +5355,13 @@
     "https://johnelliott.com/collections/accessories"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 0,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797612093.163931,
-   "last_found": 25,
-   "ok": 4,
+   "last": 1798303122.4800417,
+   "last_found": 11,
+   "ok": 5,
    "status": "ok"
   },
   "host": "johnelliott.com",
@@ -5347,14 +5406,14 @@
     "https://www.keenfootwear.com/collections/mens-uneek-trekker"
    ]
   },
-  "entry_cursor": 1,
+  "entry_cursor": 3,
   "gender_note": "found only men's collections by name; the shop also lists women's ones, so its general collections are registered for that side as a guess",
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797612271.5212066,
-   "last_found": 64,
-   "ok": 1,
+   "last": 1798303398.9511988,
+   "last_found": 108,
+   "ok": 2,
    "status": "ok"
   },
   "host": "www.keenfootwear.com",
@@ -5370,13 +5429,13 @@
    ],
    "m": []
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797612355.5352702,
+   "last": 1798303492.4857507,
    "last_found": 96,
-   "ok": 2,
+   "ok": 3,
    "status": "ok"
   },
   "host": "kaiiathelabel.com",
@@ -5417,13 +5476,13 @@
     "https://www.kavu.com/collections/onsale-mens"
    ]
   },
-  "entry_cursor": 5,
+  "entry_cursor": 1,
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1796639642.0163121,
-   "last_found": 101,
-   "ok": 1,
+   "last": 1798303556.5981646,
+   "last_found": 38,
+   "ok": 2,
    "status": "ok"
   },
   "host": "www.kavu.com",
@@ -5439,13 +5498,13 @@
     "https://kestin.co/collections/all-products"
    ]
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
-   "last": 1797626989.8771203,
-   "last_found": 13,
-   "ok": 13,
+   "last": 1798303719.26367,
+   "last_found": 35,
+   "ok": 14,
    "status": "ok"
   },
   "host": "kestin.co",
@@ -5489,15 +5548,15 @@
     "https://www.killstar.com/collections/all-mens-loungewear"
    ]
   },
-  "entry_cursor": 0,
+  "entry_cursor": 2,
   "gender_source": "collection",
   "health": {
    "fail": 2,
-   "last": 1797627078.8768415,
-   "last_found": 0,
+   "last": 1798303901.7571685,
+   "last_found": 92,
    "note": "no products found on the page; no products found on the page",
-   "ok": 1,
-   "status": "blocked"
+   "ok": 2,
+   "status": "ok"
   },
   "host": "www.killstar.com",
   "note": "auto-discovered"
@@ -5516,14 +5575,15 @@
     "https://kith.com/collections/arcteryx-mens"
    ]
   },
-  "entry_cursor": 4,
+  "entry_cursor": 5,
   "gender_note": "found only women's collections by name; the shop also lists men's ones, so its general collections are registered for that side as a guess",
   "gender_source": "collection",
   "health": {
    "fail": 0,
-   "last": 1797627191.1633384,
-   "last_found": 39,
-   "ok": 1,
+   "last": 1798303959.0394378,
+   "last_found": 52,
+   "note": "rate-limited (429) \u2014 stopping this shop for now",
+   "ok": 2,
    "status": "ok"
   },
   "host": "kith.com",
@@ -5560,8 +5620,16 @@
    ],
    "m": []
   },
-  "entry_cursor": 1,
+  "entry_cursor": 2,
   "gender_source": "collection",
+  "health": {
+   "fail": 0,
+   "last": 1798304048.6406336,
+   "last_found": 32,
+   "note": "rate-limited (429) \u2014 stopping this shop for now",
+   "ok": 1,
+   "status": "ok"
+  },
   "host": "kivari.com.au",
   "note": "auto-discovered"
  },
@@ -5602,7 +5670,7 @@
    ],
    "m": []
   },
-  "entry_cursor": 2,
+  "entry_cursor": 1,
   "gender_source": "prior",
   "health": {
    "fail": 0,
@@ -5707,19 +5775,11 @@
    "m": [
     "https://lskd.co/collections/mens",
     "https://lskd.co/collections/mens-new-arrivals",
-    "https://lskd.co/collections/mens-tops"
+    "https://lskd.co/collections/mens-tees-tanks"
    ]
   },
   "entry_cursor": 5,
   "gender_source": "collection",
-  "health": {
-   "fail": 0,
-   "last": 1797627672.9732404,
-   "last_found": 32,
-   "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 1,
-   "status": "ok"
-  },
   "host": "lskd.co",
   "note": "auto-discovered"
  },
@@ -6147,7 +6207,7 @@
    "f": [
     "https://www.lunya.co/collections/womens-all",
     "https://www.lunya.co/collections/womens-tops",
-    "https://www.lunya.co/collections/womens-washable-silk"
+    "https://www.lunya.co/collections/womens-sweaters-cardigans"
    ],
    "m": [
     "https://www.lunya.co/collections/mens-all",
@@ -6628,26 +6688,18 @@
   "brand": "Mott & Bow",
   "entries": {
    "f": [
-    "https://mottandbow.com/collections/all-women-tees",
-    "https://mottandbow.com/collections/lightweight-summer-tees-for-women",
-    "https://mottandbow.com/collections/blue-jeans-for-women"
+    "https://www.mottandbow.com/collections/all-women-tees",
+    "https://www.mottandbow.com/collections/lightweight-summer-tees-for-women",
+    "https://www.mottandbow.com/collections/blue-jeans-for-women"
    ],
    "m": [
-    "https://mottandbow.com/collections/all-men-tees",
-    "https://mottandbow.com/collections/mens-jeans",
-    "https://mottandbow.com/collections/mens-tees"
+    "https://www.mottandbow.com/collections/all-men-tees",
+    "https://www.mottandbow.com/collections/mens-jeans",
+    "https://www.mottandbow.com/collections/mens-tees"
    ]
   },
   "entry_cursor": 1,
   "gender_source": "collection",
-  "health": {
-   "fail": 0,
-   "last": 1797676446.5323207,
-   "last_found": 55,
-   "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 4,
-   "status": "ok"
-  },
   "host": "mottandbow.com",
   "note": "auto-discovered"
  },
@@ -6705,23 +6757,16 @@
    "f": [
     "https://musclenation.org/collections/all-womens-wholesale",
     "https://musclenation.org/collections/all-in-stock-womens",
-    "https://musclenation.org/collections/bf-womens-to-add"
+    "https://musclenation.org/collections/bfcm25-november-womens"
    ],
    "m": [
     "https://musclenation.org/collections/bfcm25-november-mens",
-    "https://musclenation.org/collections/bf-mens-to-add",
-    "https://musclenation.org/collections/all-in-stock-mens-copy"
+    "https://musclenation.org/collections/all-in-stock-mens-copy",
+    "https://musclenation.org/collections/dpa-bf26-mens"
    ]
   },
   "entry_cursor": 3,
   "gender_source": "collection",
-  "health": {
-   "fail": 0,
-   "last": 1797694712.4614098,
-   "last_found": 83,
-   "ok": 1,
-   "status": "ok"
-  },
   "host": "musclenation.org",
   "note": "auto-discovered"
  },
@@ -6869,25 +6914,18 @@
   "brand": "Naked & Famous",
   "entries": {
    "f": [
+    "https://www.nakedandfamousdenim.com/collections/boxing-day-2026-women",
     "https://www.nakedandfamousdenim.com/collections/fall-winter-2026",
     "https://www.nakedandfamousdenim.com/collections/naked-famous-denim-women-high-skinny"
    ],
    "m": [
     "https://www.nakedandfamousdenim.com/collections/all-mens",
-    "https://www.nakedandfamousdenim.com/collections/mens-latest-arrivals",
+    "https://www.nakedandfamousdenim.com/collections/boxing-day-2026-men",
     "https://www.nakedandfamousdenim.com/collections/men-jeans"
    ]
   },
   "entry_cursor": 3,
   "gender_source": "collection",
-  "health": {
-   "fail": 0,
-   "last": 1797695042.6081645,
-   "last_found": 44,
-   "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 13,
-   "status": "ok"
-  },
   "host": "www.nakedandfamousdenim.com",
   "note": "auto-discovered"
  },
@@ -7532,8 +7570,8 @@
   "entries": {
    "f": [
     "https://www.outdoorvoices.com/collections/shop-women",
-    "https://www.outdoorvoices.com/collections/w-shorts-skorts",
-    "https://www.outdoorvoices.com/collections/womens-tops"
+    "https://www.outdoorvoices.com/collections/womens-tops",
+    "https://www.outdoorvoices.com/collections/w-shorts-skorts"
    ],
    "m": [
     "https://www.outdoorvoices.com/collections/shop-men",
@@ -7543,14 +7581,6 @@
   },
   "entry_cursor": 2,
   "gender_source": "collection",
-  "health": {
-   "fail": 1,
-   "last": 1796782345.879248,
-   "last_found": 0,
-   "note": "no products found on the page; no products found on the page",
-   "ok": 0,
-   "status": "blocked"
-  },
   "host": "www.outdoorvoices.com",
   "note": "auto-discovered"
  },
@@ -8497,22 +8527,14 @@
   "brand": "Red Dress",
   "entries": {
    "f": [
-    "https://www.reddressboutique.com/collections/fall-outfits",
     "https://www.reddressboutique.com/collections/bump-friendly-dresses",
-    "https://www.reddressboutique.com/collections/fall-preppy-clothing"
+    "https://www.reddressboutique.com/collections/fall-outfits",
+    "https://www.reddressboutique.com/collections/spanx-womens-shapewear"
    ],
    "m": []
   },
   "entry_cursor": 2,
   "gender_source": "collection",
-  "health": {
-   "fail": 0,
-   "last": 1797750766.4493294,
-   "last_found": 54,
-   "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 4,
-   "status": "ok"
-  },
   "host": "www.reddressboutique.com",
   "note": "auto-discovered"
  },
@@ -9028,21 +9050,13 @@
   "entries": {
    "f": [],
    "m": [
+    "https://www.saxxunderwear.com/collections/combined-listing-vibe-xtra-boxer-brief-ea-eol",
     "https://www.saxxunderwear.com/collections/vibe-xtra-boxer-brief-ea-inline",
-    "https://www.saxxunderwear.com/collections/reviews-3six-five-pant",
-    "https://www.saxxunderwear.com/collections/reviews-betawave-2n1-2n1-short-regular"
+    "https://www.saxxunderwear.com/collections/reviews-3six-five-pant"
    ]
   },
   "entry_cursor": 2,
   "gender_source": "prior",
-  "health": {
-   "fail": 1,
-   "last": 1797781776.3338282,
-   "last_found": 0,
-   "note": "no products found on the page; no products found on the page",
-   "ok": 0,
-   "status": "blocked"
-  },
   "host": "www.saxxunderwear.com",
   "note": "auto-discovered"
  },
@@ -9935,8 +9949,8 @@
   "entries": {
    "f": [
     "https://www.solidandstriped.com/collections/all-products",
-    "https://www.solidandstriped.com/collections/boxing-day-11ew2v4kf4",
-    "https://www.solidandstriped.com/collections/solid-striped-collection"
+    "https://www.solidandstriped.com/collections/solid-striped-collection",
+    "https://www.solidandstriped.com/collections/solid-striped"
    ],
    "m": []
   },
@@ -11626,22 +11640,14 @@
   "brand": "White Fox",
   "entries": {
    "f": [
-    "https://whitefoxboutique.com/collections/bc-all",
     "https://whitefoxboutique.com/collections/discountable-us",
-    "https://whitefoxboutique.com/collections/discountable"
+    "https://whitefoxboutique.com/collections/discountable",
+    "https://whitefoxboutique.com/collections/clothing"
    ],
    "m": []
   },
   "entry_cursor": 0,
   "gender_source": "prior",
-  "health": {
-   "fail": 0,
-   "last": 1797910642.1005938,
-   "last_found": 70,
-   "note": "rate-limited (429) \u2014 stopping this shop for now",
-   "ok": 12,
-   "status": "ok"
-  },
   "host": "whitefoxboutique.com",
   "note": "auto-discovered"
  },
